@@ -22,17 +22,17 @@ export default function Home() {
 
   const founder: Person = {
     id: 0,
-    name: "M.Alam Khan",
+    name: "Jan Alam",
     role: "CEO",
-    img: "/images/ceo-1.jpg",
-    whatsapp: "https://wa.me/923003361510",
-    facebook: "https://www.facebook.com/alam.khan.394180/",
-    instagram: "https://instagram.com/alamkhanzargar",
-    tiktok: "https://tiktok.com/@shabnamjewellers.1",
+    img: "/images/ceo-6.jpg",
+    whatsapp: "https://wa.me/923458877668",
+    facebook: "https://www.facebook.com/janalam20/",
+    instagram: "https://instagram.com/",
+    tiktok: "https://tiktok.com/@janalam_zargar77",
     address:
       "Shabnam Jewellers, Banaras Main Sarafa Bazar Near Malang Hotel, Karachi West",
     intro:
-      "Muhammad Alam Khan is the visionary Founder & CEO of Shabnam Jewellers, with 40+ years of experience in gold jewellery.",
+      "Jan Alam is the visionary CEO of Shabnam Jewellers, with 20+ years of experience in gold jewellery.",
   };
 
   return (
@@ -62,18 +62,8 @@ export default function Home() {
             </div>
           </section>
 
-          {/* Founder Section */}
-          <section className="py-12">
-            {/* Founder Title Box */}
-            <div className="max-w-md mx-auto mb-10">
-              <div className="border-4 border-black bg-gradient-to-r from-black rounded-2xl shadow-xl p-4 text-center">
-                <h2 className="text-3xl font-extrabold tracking-wide text-white uppercase">
-                  Founder
-                </h2>
-                <div className="mt-2 w-16 h-1 bg-black mx-auto rounded"></div>
-              </div>
-            </div>
-
+          
+            <section>
             {/* Image & Info Wrapper */}
             <div className="max-w-4xl mx-auto flex flex-col md:flex-row items-center md:items-start gap-8">
               {/* Left - Image */}
